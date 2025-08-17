@@ -1,0 +1,340 @@
+/* Reset browser default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+/* Body styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main weather container */
+.weather-container {
+    background: linear-gradient(#000000, #28282A);
+    border-radius: 20px;
+    padding: 30px;
+    width: 900px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0px 0px 30px rgba(0,0,0,0.5);
+}
+
+.weather-details{
+    display: none;
+}
+
+
+
+/* Search box styling */
+.search-box {
+    width: 50%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 15px;
+}
+.search-box input {
+    padding: 5px 20px;
+    border: 0;
+    background: #FFFFFF2B;
+    color: #fff;
+    font-family: "Poppins";
+    font-weight: 500;
+    outline: 0;
+    border-radius: 3px;
+}
+.search-box .material-symbols-outlined {
+    font-weight: 1000;
+    background: #FFFFFF2B;
+    padding: 3px;
+    border-radius: 3px;
+}
+
+/* Location and Date */
+
+/* Main weather section */
+.main-weather {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Weather info (left side) */
+.weather-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.location-date{
+   display: flex;
+   gap: 5px;
+   justify-content: center;
+   align-items: center;
+}
+.location-date span{
+    font-size: 15px;
+}
+.temperature {
+    font-size: 64px;
+    font-weight: 600;
+}
+.condition {
+    font-size: 20px;
+    opacity: 0.8;
+}
+.extra-details {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Weather icon */
+.weather-icon img {
+    width: 150px;
+}
+
+/* Hourly section */
+.hourly {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    opacity: 0.8;
+    gap: 6px;
+    align-self: flex-end;
+}
+.hourly .hour {
+    text-align: center;
+    background: #FFFFFF21;
+    padding: 7px 29px;
+    border-radius: 8px;
+}
+.hour h2 {
+    font-size: 12px;
+}
+
+/* Weekly section */
+.weekly {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 200px;
+}
+.week-day {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.week-day img {
+    width: 20px;
+    align-self: center;
+    margin: 0;
+    
+}
+
+/* Bottom section layout */
+.bottom-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+
+
+.front-details {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+
+}
+.front-details span{
+    font-size: 120px;
+}
+
+.front-details h1{
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.invalid-details {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    display: none;
+
+}
+
+.invalid-details span {
+    font-size: 120px;
+}
+
+.invalid-details h1 {
+    font-weight: 400;
+    font-size: 20px;
+}
+
+
+
+
+
+
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .weather-container {
+        width: 95%;
+        height: 95vh;
+        padding: 20px;
+    }
+    .temperature {
+        font-size: 48px;
+    }
+  .location-date{
+      justify-content: start;
+  }
+    .search-box {
+        width: 70%;
+    }
+    .hourly .hour {
+        padding: 7px 20px;
+    }
+}
+
+/* Mobile Landscape & Small Tablets */
+@media (max-width: 768px) {
+    .main-weather {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    .weather-icon img {
+        width: 120px;
+    }
+    .extra-details {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .bottom-section {
+        flex-direction: column;
+        align-items: center;
+    }
+    .weekly {
+        width: 100%;
+    }
+    .hourly {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) {
+   
+    
+   .weather-container {
+    background: linear-gradient(#000000, #28282A);
+    border-radius: 2px;
+   
+    width: 900px;
+    width: 100%;
+    height: 100vh;
+    overflow: scroll;
+    display: flex;
+    flex-direction: column;
+   
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.5);
+}
+    .search-box {
+        width: 100%;
+        display: flex;
+        padding-top: 10px;
+        align-items: center;
+        justify-content: center;
+      
+    }
+   .search-box input{
+       width: 90%;
+   }
+   .weather-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  
+
+    
+}
+
+
+    .location-date {
+     justify-content: center;
+ 
+}
+  .weather-icon{
+      width: 100%;
+  }
+
+  .weather-icon img{
+      width: 55%;
+     
+      
+  }
+    .temperature {
+        font-size: 40px;
+    }
+    .condition {
+        font-size: 16px;
+    }
+   .hourly{
+       display: flex;
+       width: 100%;
+      
+   }
+    .hourly .hour {
+        border-radius: 3px;
+        font-size: 5px;
+        padding: 6px 8px;
+    }
+   .hour .time{
+       font-size:9px;
+   }
+    
+    
+    .weekly {
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+justify-content: center;
+align-items: space-between;
+    }
+}
